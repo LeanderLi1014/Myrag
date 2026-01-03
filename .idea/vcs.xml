@@ -3,5 +3,6 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/private-rag-embeddinggemma" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ragt" vcs="Git" />
   </component>
 </project>
